@@ -49,10 +49,17 @@ export function Hero() {
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <ButtonLink href={venue.phoneHref} variant="gold" className="w-full text-base font-extrabold shadow-[0_18px_45px_rgba(0,0,0,0.42)] sm:w-auto" aria-label={`Call ${venue.phoneDisplay} to check availability`}>
               <Phone size={18} aria-hidden="true" />
-              Call to Check Availability
+              Call for Dates &amp; Rates
             </ButtonLink>
             <WhatsAppLink variant="light" className="w-full sm:w-auto" label="Send a WhatsApp Enquiry" />
           </div>
+
+          <p className="mt-5 text-sm font-semibold leading-6 text-white drop-shadow-sm">
+            Listed hall rental: {venue.pricing.find((item) => item.label === 'Half Day')?.price} half day · {venue.pricing.find((item) => item.label === 'Full Day')?.price} full day.{' '}
+            <a href="#pricing" className="underline decoration-temple-200 underline-offset-4 hover:text-temple-100 focus-visible:rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+              See pricing details
+            </a>
+          </p>
 
           <div className="mt-6 max-w-2xl rounded-md border border-white/18 bg-black/20 p-4 text-sm font-semibold leading-6 text-temple-50 shadow-sm backdrop-blur">
             <p className="flex items-start gap-2">

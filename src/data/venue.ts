@@ -64,10 +64,10 @@ const googleMapsUrl = 'https://maps.app.goo.gl/V9XTVBspNWg9tjUS9?g_st=ac';
 
 export const venue = {
   name: 'Kashi Vishwanatha Kalyana Mantapa',
-  heroHeading: 'Wedding & Convention Hall near Yelahanka, Bengaluru',
+  heroHeading: 'Kashi Vishwanatha Convention Hall near Yelahanka, Bengaluru',
   tagline: 'Located in Gantiganahalli near Yelahanka, the venue offers vegetarian dining, guest rooms and space for up to 1,000 guests.',
   addressShort: '26/1, NITTE Meenakshi College Rd, BSF Campus, Gantiganahalli, Karnataka 560119',
-  homeLocationNote: 'In Gantiganahalli, 5mins from NITTE and Manipal Academy; 20mins from Yelahanka New Town.',
+  homeLocationNote: 'In Gantiganahalli, about 5 minutes from NITTE and Manipal Academy; about 20 minutes from Yelahanka New Town.',
   addressLines: [
     '26/1, NITTE Meenakshi College Rd',
     'BSF Campus',
@@ -191,6 +191,10 @@ export const venue = {
     { label: 'Building and serial lighting provided', icon: Sparkles }
   ] satisfies Array<{ label: string; icon: LucideIcon }>,
   faqs: [
+    {
+      question: 'Where is Kashi Vishwanatha Convention Hall near Yelahanka?',
+      answer: 'Kashi Vishwanatha Kalyana Mantapa is at 26/1, NITTE Meenakshi College Road, BSF Campus, Gantiganahalli, Karnataka 560119, next to Kashi Vishwanatha Temple. It is near Yelahanka; use the directions link or call the venue for help planning your visit.'
+    },
     {
       question: 'What functions are hosted?',
       answer: 'The venue is intended for traditional family functions including weddings, engagements, receptions and naming ceremonies. For date availability and arrangements, families should call the manager directly.'

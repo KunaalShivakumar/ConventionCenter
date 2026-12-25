@@ -7,7 +7,7 @@ export function BottomBar() {
       <div className="grid grid-cols-2 gap-2">
         <a href={venue.phoneHref} className="col-span-2 flex min-h-[52px] items-center justify-center gap-2 rounded-md bg-gradient-to-r from-rose via-temple-600 to-temple-500 px-3 py-3 text-sm font-bold text-white shadow-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-temple-700" aria-label={`Call ${venue.phoneDisplay} to check availability`}>
           <Phone size={18} aria-hidden="true" />
-          Call to Check Availability
+          Call for Dates & Rates
         </a>
         <a href={venue.whatsappUrl} target="_blank" rel="noreferrer" className="flex min-h-11 items-center justify-center gap-1 rounded-md border border-temple-700/20 bg-temple-50 px-2 text-sm font-semibold text-temple-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-temple-700">
           <MessageCircle size={17} aria-hidden="true" />
